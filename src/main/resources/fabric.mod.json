@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "tntnotify",
+	"version": "${version}",
+	"name": "TNTnotify",
+	"description": "Mod notify a player near tnt explosion",
+	"authors": [
+		"lykavii1337"
+	],
+	"contact": {
+		"homepage": "discord lykavii1337",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/tntnotify/icon.png",
+
+	"environment": "client",
+
+	"entrypoints": {
+		"client": [
+			"lykavii.xyz.TntDetectorClient"
+		]
+	},
+
+
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
